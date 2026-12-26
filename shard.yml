@@ -1,0 +1,10 @@
+name: ara4541
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Board Strategy Games Organizer — board strategy games organizer with cards, collections, records and shared responsibilities (ARA 4541, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara4541:
+    main: src/main.cr
